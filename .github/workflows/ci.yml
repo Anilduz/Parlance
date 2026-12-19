@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - run: dotnet test Parlance.slnx -c Release
+      - name: CLI smoke test
+        run: |
+          set +e
+          echo "Lutfen bekleyin. Indirim 20% oldu. Istersen iptal edebilirsin." \
+            | dotnet run --project src/Parlance.Cli -c Release -- - --culture tr-TR --formality formal
+          test $? -eq 1
+      - run: dotnet pack Parlance.slnx -c Release -o artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nupkg
+          path: artifacts/*.nupkg

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Parlance.Cli/Parlance.Cli.csproj" />
+    <Project Path="src/Parlance/Parlance.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Parlance.Tests/Parlance.Tests.csproj" />
+  </Folder>
+</Solution>
