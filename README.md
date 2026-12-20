@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/Anilduz/Parlance/main/assets/parlance.png" width="120" alt="Parlance logo"></p>
+
 # Parlance
 
 **Checks that LLM output actually fits the locale you asked for.**

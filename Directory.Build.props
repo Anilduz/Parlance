@@ -10,10 +10,13 @@
     <PackageProjectUrl>https://github.com/Anilduz/Parlance</PackageProjectUrl>
     <RepositoryUrl>https://github.com/Anilduz/Parlance</RepositoryUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageIconSource>parlance.png</PackageIconSource>
     <PackageTags>llm;ai;localization;i18n;l10n;formality;guardrails;chatbot;microsoft-extensions-ai;ichatclient;translation</PackageTags>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
   </PropertyGroup>
   <ItemGroup Condition="'$(IsPackable)' != 'false'">
     <None Include="$(MSBuildThisFileDirectory)README.md" Pack="true" PackagePath="\" />
+    <None Include="$(MSBuildThisFileDirectory)assets/$(PackageIconSource)" Pack="true" PackagePath="\icon.png" Visible="false" />
   </ItemGroup>
 </Project>

@@ -6,6 +6,7 @@
     <PackAsTool>true</PackAsTool>
     <ToolCommandName>parlance</ToolCommandName>
     <PackageId>Parlance.Cli</PackageId>
+    <PackageIconSource>parlance-cli.png</PackageIconSource>
     <Description>Command line checker for translated and LLM-generated text: formal/informal address mixing, English leaks, wrong number/date/percent formats and missing diacritics in .json, .resx, .po, .md and .txt files.</Description>
   </PropertyGroup>
   <ItemGroup>
