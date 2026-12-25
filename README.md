@@ -4,6 +4,8 @@
 
 **Checks that LLM output actually fits the locale you asked for.**
 
+**Documentation:** [anilduz.com/docs/parlance](https://anilduz.com/docs/parlance/)
+
 Ask a model for a German answer in the formal "Sie" and you will regularly get a "du" halfway through, a closing line in English, `1,234.56 €` instead of `1.234,56 €`, or `12/25/2026` instead of `25.12.2026`. None of this throws an error. Users simply see a product that feels machine-translated.
 
 Parlance catches these problems deterministically, without a second LLM call. It runs in microseconds per response.
@@ -105,6 +107,8 @@ dotnet test Parlance.slnx
 Globalization data comes from ICU. In `InvariantGlobalization` mode the format rules have no locale data to work with.
 
 ## Türkçe
+
+Türkçe özet ve kurulum: [anilduz.com/docs/parlance/turkce.html](https://anilduz.com/docs/parlance/turkce.html)
 
 **Parlance**, LLM çıktısının istenen dile ve locale'e gerçekten uyup uymadığını denetleyen bir .NET kütüphanesidir. Aynı yanıtta resmi ve samimi hitabın karışmasını yakalar: Almanca Sie/du, Fransızca vous/tu, İspanyolca usted/tú, İtalyanca Lei/tu, Felemenkçe u/jij ve Türkçede ekler dahil siz/sen. Ayrıca İngilizceye kayan cümleleri ("Sure!", "I hope this helps"), başka locale'e ait sayı, yüzde, para ve tarih formatlarını (`1,234.56`, `50%`, `12/25/2026`) ve aksanı düşmüş kelimeleri (`Turkce`, `deja`) bulur.
 
